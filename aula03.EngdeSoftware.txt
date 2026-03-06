@@ -1,0 +1,33 @@
+   Engenharia de software -> Produto
+    *Cs Instrução            *Materialidade
+    *Dados                   *Fabricação
+    *Documentação            *Desgaste
+
+    Comunicação(Requisitos, carac prod.) -> Planejamento(Prod,custo,prod) -> Projeto(UML) -> Construção(Cod.) -> Entrega(Manutenção, DX)   <-- Modelo de processo
+      Planejamento->Comunicação (Exemplo de processo Iterativo);
+                --> Processo Iterativo é quando eu posso voltar de uma etapa para outra.
+
+    Q.A -> Revisão e Teste.
+
+    Fluxo ou Ciclo Incremental:
+           -> Adicionar ou incrementar processos aos poucos, ir fazendo o processo iterativo.
+           -> O produto esta sendo dividido em pedaços e vai fazendo a entrega desses pedaços.
+
+    
+    Fluxo de Processo em Paralelo:
+           -> Quando eu posso fazer varias etapas ao mesmo tempo, vou antecipando etapas para ganhar tempo e terminar o projeto mais rapido.
+
+    Metodologia/Ciclo de Vida de desenvolvimento de Software: 
+        -> É a forma como a equipe organiza o Modelo de Processo de um software, desde quando ele cria ate ele ficar parado.
+        -> Na maioria dos softwares utiliza-se a metodologia agil de um modelo incremental.
+        -> Modelos de Processos Preescritivos(tradicionais(mais antigo);
+                        - Modelo/Ciclo Cascata -> o cliente só vai ter contato com o produto quando já estiver pronto).
+        -> Modelo V - Para cada etapa do modelo de processo deve-se fazer um teste ou uma avaliação.
+
+    Aretfato -> um documento que contém letras e símbolos, ex: planta de uma casa, documento das etapas do Modelo de processo, código e executável também se encaixam em artefatos.
+
+    Prototipação -> tem uma evolução descontrolada, não se sabe como realmente vai ficar no final, só se sabe o que quer agora mas a conclusão por completo é imprevisível.
+                 -> a ideia é fazer algo rápido, é um prototipo então ele é feito para entregar algo e receber um feedback e a medida desse ciclo o processo/sistema vai melhorando; 
+                     - a partir do momento que se entende tudo que o cliente quer, o prototipo é desmontado e criado um software novo.
+
+    Modelo Espiral -> Para cada modulo feito é preciso ser feito uma análise de risco.
