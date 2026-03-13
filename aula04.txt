@@ -1,0 +1,13 @@
+Scrum
+- Método de desenvolvimento ágil de software;
+
+- Backlog do Sprint: Itens pendentes do Backlog expandidos pela equipe, ou seja, peguei uma tarefa grande e 
+  divido ela com toda minha equipe organizando o que cada um vai fazer, tudo isso tendo um tempo X para entregar.
+
+- Backlog do Produto: Um conjunto de requisitos que eu armazeno no sistema, funcionalidades, o que o sistema vai fazer, tudo que eu tenho para fazer no meu produto.
+
+- O modelo Scrum proporciona reuniões diárias para que todos os membros descutam as questões do que fazer e entregar o produto dentro do prazo definido pelo cliente.
+
+  * Comunicação --> Planejameno --> Projeto --> Construção --> Entrega.
+
+- Backlog: é uma lista ordenada e dinâmica de tarefas, funcionalidades, melhorias e correções (bugs) necessárias para um projeto ou produto.
